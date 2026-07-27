@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fill PDF Form"
+  short_description: "Fill editable PDF forms from supplied values"
+  default_prompt: "Use $fill-pdf-form to fill this editable PDF from my supplied values."
